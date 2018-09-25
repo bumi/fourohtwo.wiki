@@ -6,6 +6,7 @@ The following resources provide inspiration and help on developing a browser plu
 * [Mozilla extension developer portal](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons)
 * [Firefox extension getting started](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions)
 * [Firefox extension examples](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Examples)
+* [Article: Browser extension with vue.js](https://medium.com/javascript-in-plain-english/i-built-a-browser-extension-with-vue-76779d0a6238)
 
 ### Open Source extensions: 
 
