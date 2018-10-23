@@ -4,3 +4,5 @@ fourohtwo (402) is the working title for the browser based micro payment solutio
 
 The basic idea is to develop a Bitcoin lightning based solution that allows the browser to pay for content/data it receives from a server.
 The communication is done as much as possible automatically in the background and the user only needs to confirm the payment.
+
+Whenever a server responds with a `402 Payment Required` status code and a lightning bolt invoice in a response header (or http body) the browser plugin prompts the user for payment confirmation. If the user confirms (or has set some automatic payment rule) the plugin uses the connected lightning node to pay the invoice refreshes the request including the preimage of the payment. 
